@@ -1,0 +1,1 @@
+# gamma-mc-plugin
